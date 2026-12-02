@@ -9,7 +9,7 @@
     "openTypes": [],
     "units": [],
     "unknownStreak": 0,
-    "checked": "2026-12-02T11:53:24.116Z"
+    "checked": "2026-12-02T12:00:03.146Z"
   },
   "zernike-tower": {
     "ok": true,
@@ -21,7 +21,7 @@
     "openTypes": [],
     "units": [],
     "unknownStreak": 0,
-    "checked": "2026-12-02T11:53:24.659Z"
+    "checked": "2026-12-02T12:00:03.823Z"
   },
   "oosterhamrikkade": {
     "ok": true,
@@ -32,7 +32,7 @@
     "openTypes": [],
     "units": [],
     "unknownStreak": 0,
-    "checked": "2026-12-02T11:53:25.854Z"
+    "checked": "2026-12-02T12:00:05.207Z"
   },
   "zernike-short": {
     "ok": true,
@@ -55,12 +55,12 @@
       }
     ],
     "unknownStreak": 0,
-    "checked": "2026-12-02T11:53:26.530Z"
+    "checked": "2026-12-02T12:00:07.431Z"
   },
   "social-hub": {
     "ok": true,
     "soldOut": true,
     "unknownStreak": 0,
-    "checked": "2026-12-02T11:53:30.205Z"
+    "checked": "2026-12-02T12:00:11.191Z"
   }
 }
