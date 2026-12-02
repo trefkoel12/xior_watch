@@ -1,34 +1,15 @@
 {
   "eendrachtskade": {
     "ok": true,
-    "available": true,
+    "available": false,
     "byRoom": {
-      "29888": 2,
+      "29888": 0,
       "32266": 0
     },
-    "openTypes": [
-      "29888"
-    ],
-    "units": [
-      {
-        "type": "Comfy (from €615)",
-        "name": "2-027B",
-        "sqm": 57,
-        "date": "01/01/2028",
-        "rent": 623,
-        "apply": "https://eendrachtskade-xiorstudenthousing.securerc.co.uk/onlineleasing/xior-eendrachtskade-nlgeends/oleapplication.aspx?stepname=RentalOptions&myLeaseCafeType=2&myOlePropertyId=185832&floorPlans=1111685&UnitTypeId=34677&ATId=3281&SchoolId=648&rentallevel=1&header=1"
-      },
-      {
-        "type": "Comfy (from €615)",
-        "name": "2-094",
-        "sqm": 19,
-        "date": "01/01/2028",
-        "rent": 623,
-        "apply": "https://eendrachtskade-xiorstudenthousing.securerc.co.uk/onlineleasing/xior-eendrachtskade-nlgeends/oleapplication.aspx?stepname=RentalOptions&myLeaseCafeType=2&myOlePropertyId=185832&floorPlans=1111685&UnitTypeId=34676&ATId=3281&SchoolId=648&rentallevel=1&header=1"
-      }
-    ],
+    "openTypes": [],
+    "units": [],
     "unknownStreak": 0,
-    "checked": "2026-12-02T08:54:23.978Z"
+    "checked": "2026-12-02T09:23:21.817Z"
   },
   "zernike-tower": {
     "ok": true,
@@ -40,7 +21,7 @@
     "openTypes": [],
     "units": [],
     "unknownStreak": 0,
-    "checked": "2026-12-02T08:54:24.463Z"
+    "checked": "2026-12-02T09:23:22.970Z"
   },
   "oosterhamrikkade": {
     "ok": true,
@@ -51,7 +32,7 @@
     "openTypes": [],
     "units": [],
     "unknownStreak": 0,
-    "checked": "2026-12-02T08:54:24.889Z"
+    "checked": "2026-12-02T09:23:23.541Z"
   },
   "zernike-short": {
     "ok": true,
@@ -74,12 +55,12 @@
       }
     ],
     "unknownStreak": 0,
-    "checked": "2026-12-02T08:54:25.369Z"
+    "checked": "2026-12-02T09:23:24.576Z"
   },
   "social-hub": {
     "ok": true,
     "soldOut": true,
     "unknownStreak": 0,
-    "checked": "2026-12-02T08:54:28.967Z"
+    "checked": "2026-12-02T09:23:28.189Z"
   }
 }
