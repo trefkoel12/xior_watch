@@ -9,7 +9,7 @@
     "openTypes": [],
     "units": [],
     "unknownStreak": 0,
-    "checked": "2026-12-04T10:23:47.871Z"
+    "checked": "2026-12-04T10:53:32.368Z"
   },
   "zernike-tower": {
     "ok": true,
@@ -21,7 +21,7 @@
     "openTypes": [],
     "units": [],
     "unknownStreak": 0,
-    "checked": "2026-12-04T10:23:49.443Z"
+    "checked": "2026-12-04T10:53:33.035Z"
   },
   "oosterhamrikkade": {
     "ok": true,
@@ -32,35 +32,24 @@
     "openTypes": [],
     "units": [],
     "unknownStreak": 0,
-    "checked": "2026-12-04T10:23:51.328Z"
+    "checked": "2026-12-04T10:53:33.588Z"
   },
   "zernike-short": {
     "ok": true,
-    "available": true,
+    "available": false,
     "byRoom": {
-      "32268": 1,
+      "32268": 0,
       "32269": 0
     },
-    "openTypes": [
-      "32268"
-    ],
-    "units": [
-      {
-        "type": "Comfy",
-        "name": "1-180",
-        "sqm": 21,
-        "date": "01/12/2026",
-        "rent": 1369.99,
-        "apply": "https://hoogeweg1-xiorstudenthousing.securerc.co.uk/onlineleasing/nlghoogs-hoogeweg-1-groningen/oleapplication.aspx?stepname=RentalOptions&myLeaseCafeType=2&myOlePropertyId=185180&floorPlans=1109040&UnitTypeId=28341&ATId=18429&SchoolId=648&rentallevel=1&header=1"
-      }
-    ],
+    "openTypes": [],
+    "units": [],
     "unknownStreak": 0,
-    "checked": "2026-12-04T10:23:52.438Z"
+    "checked": "2026-12-04T10:53:34.111Z"
   },
   "social-hub": {
     "ok": true,
     "soldOut": true,
     "unknownStreak": 0,
-    "checked": "2026-12-04T10:23:55.823Z"
+    "checked": "2026-12-04T10:53:37.661Z"
   }
 }
