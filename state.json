@@ -9,7 +9,7 @@
     "openTypes": [],
     "units": [],
     "unknownStreak": 0,
-    "checked": "2026-12-09T14:53:24.514Z"
+    "checked": "2026-12-09T15:02:59.512Z"
   },
   "zernike-tower": {
     "ok": true,
@@ -21,7 +21,7 @@
     "openTypes": [],
     "units": [],
     "unknownStreak": 0,
-    "checked": "2026-12-09T14:53:25.537Z"
+    "checked": "2026-12-09T15:03:01.892Z"
   },
   "oosterhamrikkade": {
     "ok": true,
@@ -32,10 +32,10 @@
     "openTypes": [],
     "units": [],
     "unknownStreak": 0,
-    "checked": "2026-12-09T14:53:26.310Z"
+    "checked": "2026-12-09T15:03:03.512Z"
   },
   "zernike-short": {
-    "ok": true,
+    "ok": false,
     "available": false,
     "byRoom": {
       "32268": 0,
@@ -43,13 +43,14 @@
     },
     "openTypes": [],
     "units": [],
-    "unknownStreak": 0,
-    "checked": "2026-12-09T14:53:27.165Z"
+    "unknownStreak": 1,
+    "checked": "2026-12-09T15:03:07.091Z",
+    "error": "page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:234:30), <anonymous>:6:21)\n    at UtilityScript.evaluate (<anonymous>:236:17)\n    at UtilityScript.<anonymous> (<anonymous>:1:"
   },
   "social-hub": {
     "ok": true,
     "soldOut": true,
     "unknownStreak": 0,
-    "checked": "2026-12-09T14:53:30.277Z"
+    "checked": "2026-12-09T15:03:09.927Z"
   }
 }
