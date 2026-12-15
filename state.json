@@ -1,6 +1,6 @@
 {
   "eendrachtskade": {
-    "ok": true,
+    "ok": false,
     "available": false,
     "byRoom": {
       "29888": 0,
@@ -8,11 +8,12 @@
     },
     "openTypes": [],
     "units": [],
-    "unknownStreak": 0,
-    "checked": "2026-12-15T18:23:29.910Z"
+    "unknownStreak": 1,
+    "checked": "2026-12-15T18:53:24.488Z",
+    "error": "endpoint gave no usable answer — non-JSON (403: \"<!DOCTYPE html>\n<html>\n<head>\n  <title>Just a moment...</title>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content\")"
   },
   "zernike-tower": {
-    "ok": true,
+    "ok": false,
     "available": false,
     "byRoom": {
       "29907": 0,
@@ -20,22 +21,24 @@
     },
     "openTypes": [],
     "units": [],
-    "unknownStreak": 0,
-    "checked": "2026-12-15T18:23:31.050Z"
+    "unknownStreak": 1,
+    "checked": "2026-12-15T18:53:24.523Z",
+    "error": "endpoint gave no usable answer — non-JSON (403: \"<!DOCTYPE html>\n<html>\n<head>\n  <title>Just a moment...</title>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content\")"
   },
   "oosterhamrikkade": {
-    "ok": true,
+    "ok": false,
     "available": false,
     "byRoom": {
       "29894": 0
     },
     "openTypes": [],
     "units": [],
-    "unknownStreak": 0,
-    "checked": "2026-12-15T18:23:31.674Z"
+    "unknownStreak": 1,
+    "checked": "2026-12-15T18:53:24.570Z",
+    "error": "endpoint gave no usable answer — non-JSON (403: \"<!DOCTYPE html>\n<html>\n<head>\n  <title>Just a moment...</title>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content\")"
   },
   "zernike-short": {
-    "ok": true,
+    "ok": false,
     "available": false,
     "byRoom": {
       "32268": 0,
@@ -43,13 +46,14 @@
     },
     "openTypes": [],
     "units": [],
-    "unknownStreak": 0,
-    "checked": "2026-12-15T18:23:32.240Z"
+    "unknownStreak": 1,
+    "checked": "2026-12-15T18:53:24.609Z",
+    "error": "endpoint gave no usable answer — non-JSON (403: \"<!DOCTYPE html>\n<html>\n<head>\n  <title>Just a moment...</title>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content\")"
   },
   "social-hub": {
     "ok": true,
     "soldOut": true,
     "unknownStreak": 0,
-    "checked": "2026-12-15T18:23:35.620Z"
+    "checked": "2026-12-15T18:53:28.132Z"
   }
 }
