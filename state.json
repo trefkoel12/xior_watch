@@ -8,8 +8,8 @@
     },
     "openTypes": [],
     "units": [],
-    "unknownStreak": 512,
-    "checked": "2026-12-25T20:38:33.287Z",
+    "unknownStreak": 513,
+    "checked": "2026-12-25T20:53:28.882Z",
     "error": "endpoint gave no usable answer — non-JSON (403: \"<!DOCTYPE html>\n<html>\n<head>\n  <title>Just a moment...</title>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content\")"
   },
   "zernike-tower": {
@@ -21,8 +21,8 @@
     },
     "openTypes": [],
     "units": [],
-    "unknownStreak": 512,
-    "checked": "2026-12-25T20:38:33.308Z",
+    "unknownStreak": 513,
+    "checked": "2026-12-25T20:53:28.913Z",
     "error": "endpoint gave no usable answer — non-JSON (403: \"<!DOCTYPE html>\n<html>\n<head>\n  <title>Just a moment...</title>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content\")"
   },
   "oosterhamrikkade": {
@@ -33,8 +33,8 @@
     },
     "openTypes": [],
     "units": [],
-    "unknownStreak": 512,
-    "checked": "2026-12-25T20:38:33.332Z",
+    "unknownStreak": 513,
+    "checked": "2026-12-25T20:53:28.935Z",
     "error": "endpoint gave no usable answer — non-JSON (403: \"<!DOCTYPE html>\n<html>\n<head>\n  <title>Just a moment...</title>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content\")"
   },
   "zernike-short": {
@@ -46,14 +46,14 @@
     },
     "openTypes": [],
     "units": [],
-    "unknownStreak": 512,
-    "checked": "2026-12-25T20:38:33.358Z",
+    "unknownStreak": 513,
+    "checked": "2026-12-25T20:53:28.957Z",
     "error": "endpoint gave no usable answer — non-JSON (403: \"<!DOCTYPE html>\n<html>\n<head>\n  <title>Just a moment...</title>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content\")"
   },
   "social-hub": {
     "ok": true,
     "soldOut": true,
     "unknownStreak": 0,
-    "checked": "2026-12-25T20:38:36.917Z"
+    "checked": "2026-12-25T20:53:32.264Z"
   }
 }
